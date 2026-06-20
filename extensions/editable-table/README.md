@@ -1,5 +1,4 @@
-# Action Extension
+The productEdit page consists of a extension which will direct a shopify's product to a custom page consisting of 2 tabs. One for the variants and another for the metafields. The editable table that displays the products variant details like SKUs, price, Weight, and Image.
 
-Admin action extensions enable app developers to build custom functionality into the context of Shopify Admin. These extensions surface as launchable menu actions that open interactive modals at various extension targets and enhance the merchant experience. Developers can build the content of these extensions using Shopify's UI Extension components for Admin.
+On the other hand , the metafields consists of the editable table of unstructured metafields. This will be used to Add as well as delete metafields as required.
 
-Learn more about Admin action extensions in Shopify’s [developer documentation](https://shopify.dev/docs/apps/admin/admin-actions-and-blocks).
